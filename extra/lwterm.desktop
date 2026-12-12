@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Name=lwterm
+GenericName=Terminal
+Comment=A lightweight GPU-accelerated terminal emulator
+Exec=lwterm
+TryExec=lwterm
+Icon=lwterm
+Terminal=false
+Categories=System;TerminalEmulator;
+Keywords=shell;prompt;command;commandline;cmd;
+StartupWMClass=lwterm
+Actions=New;
+
+[Desktop Action New]
+Name=New Terminal
+Exec=lwterm
